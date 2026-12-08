@@ -1,0 +1,28 @@
+{
+  "total_entidades": 15,
+  "entidades_activas": 9,
+  "entidades_inactivas": 6,
+  "entidades_con_descripcion_faltante": 4,
+  "lista_entidades_con_descripcion_faltante": [
+    {
+      "id": 3,
+      "nombre": "Impresora láser IMP-003",
+      "estado": "inactivo"
+    },
+    {
+      "id": 6,
+      "nombre": "Almacenamiento en red NAS-001",
+      "estado": "activo"
+    },
+    {
+      "id": 9,
+      "nombre": "Router perimetral RTR-001",
+      "estado": "inactivo"
+    },
+    {
+      "id": 13,
+      "nombre": "Impresora multifunción IMP-009",
+      "estado": "activo"
+    }
+  ]
+}

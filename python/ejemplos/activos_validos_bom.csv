@@ -1,0 +1,16 @@
+﻿id,nombre,descripcion,estado,fecha_creacion
+1,Laptop de desarrollo LAP-001,Laptop de 14 pulgadas con 16 GB de RAM y SSD de 512 GB asignada al equipo de desarrollo web.,activo,2026-01-15T09:00:00Z
+2,Monitor de oficina MON-014,Monitor de 24 pulgadas Full HD.,activo,2026-01-20T10:30:00Z
+3,Impresora láser IMP-003,,inactivo,2026-02-02T08:15:00Z
+4,Servidor de aplicaciones SRV-001,"Servidor en rack de 1U con dos procesadores de 16 núcleos, 128 GB de RAM y almacenamiento RAID 10; aloja las aplicaciones internas de prueba y su base de datos de ensayo.",activo,2026-02-10T14:00:00Z
+5,Switch de red SWT-002,Switch administrable de 24 puertos Gigabit con 4 enlaces SFP para la planta baja.,activo,2026-02-18T11:45:00Z
+6,Almacenamiento en red NAS-001,,activo,2026-03-01T09:20:00Z
+7,Computadora de escritorio PC-021,Equipo compacto de escritorio para el área de soporte con Windows 11.,activo,2026-03-05T16:10:00Z
+8,Laptop de ventas LAP-017,Laptop retirada por batería defectuosa; pendiente de diagnóstico.,inactivo,2026-03-12T13:00:00Z
+9,Router perimetral RTR-001,   ,inactivo,2026-03-20T07:50:00Z
+10,Monitor de diseño MON-022,Monitor 4K calibrado.,inactivo,2026-04-01T12:00:00Z
+11,Disco externo DSK-005,Disco USB de 2 TB para respaldos semanales.,activo,2026-04-08T15:30:00Z
+12,Punto de acceso inalámbrico WAP-004,Punto de acceso Wi-Fi 6 instalado en la sala de reuniones del segundo piso.,activo,2026-04-15T10:05:00Z
+13,Impresora multifunción IMP-009,,activo,2026-04-22T09:40:00Z
+14,Servidor de respaldo SRV-004,Servidor torre dado de baja tras la migración de respaldos al nuevo almacenamiento; se conserva para consulta de registros históricos.,inactivo,2026-05-03T17:25:00Z
+15,Computadora de escritorio PC-008,Equipo de recepción reemplazado por un modelo compacto.,inactivo,2026-05-10T08:00:00Z

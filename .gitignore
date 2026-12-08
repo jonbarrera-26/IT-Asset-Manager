@@ -1,0 +1,27 @@
+# Configuración local de Claude Code (permisos de la sesión, no forma parte del proyecto)
+.claude/settings.local.json
+.claude/launch.json
+
+# Variables de entorno reales (solo se versiona .env.example)
+.env
+.env.*
+!.env.example
+
+# Dependencias instaladas
+node_modules/
+backend/vendor/
+
+# Archivos generados
+frontend/dist/
+frontend/coverage/
+python/salida/
+__pycache__/
+*.pyc
+
+# Base de datos SQLite local (se crea con las migraciones)
+backend/database/*.sqlite
+
+# Sistema operativo y editores
+.DS_Store
+.idea/
+.vscode/

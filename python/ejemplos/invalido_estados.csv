@@ -1,0 +1,4 @@
+id,nombre,descripcion,estado,fecha_creacion
+1,Laptop LAP-901,Equipo de prueba,activo,2026-01-01T00:00:00Z
+2,Monitor MON-901,Monitor de prueba,en reparacion,2026-01-02T00:00:00Z
+3,Switch SWT-901,,ACTIVO ,2026-01-03T00:00:00Z

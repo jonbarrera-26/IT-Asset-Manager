@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop de desarrollo LAP-001",
+    "descripcion": "Laptop de 14 pulgadas con 16 GB de RAM y SSD de 512 GB asignada al equipo de desarrollo web.",
+    "estado": "activo",
+    "fecha_creacion": "2026-01-15T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "nombre": "Monitor de oficina MON-014",
+    "descripcion": "Monitor de 24 pulgadas Full HD.",
+    "estado": "activo",
+    "fecha_creacion": "2026-01-20T10:30:00Z"
+  },
+  {
+    "id": 3,
+    "nombre": "Impresora láser IMP-003",
+    "descripcion": "",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-02-02T08:15:00Z"
+  },
+  {
+    "id": 4,
+    "nombre": "Servidor de aplicaciones SRV-001",
+    "descripcion": "Servidor en rack de 1U con dos procesadores de 16 núcleos, 128 GB de RAM y almacenamiento RAID 10; aloja las aplicaciones internas de prueba y su base de datos de ensayo.",
+    "estado": "activo",
+    "fecha_creacion": "2026-02-10T14:00:00Z"
+  },
+  {
+    "id": 5,
+    "nombre": "Switch de red SWT-002",
+    "descripcion": "Switch administrable de 24 puertos Gigabit con 4 enlaces SFP para la planta baja.",
+    "estado": "activo",
+    "fecha_creacion": "2026-02-18T11:45:00Z"
+  },
+  {
+    "id": 6,
+    "nombre": "Almacenamiento en red NAS-001",
+    "descripcion": null,
+    "estado": "activo",
+    "fecha_creacion": "2026-03-01T09:20:00Z"
+  },
+  {
+    "id": 7,
+    "nombre": "Computadora de escritorio PC-021",
+    "descripcion": "Equipo compacto de escritorio para el área de soporte con Windows 11.",
+    "estado": "activo",
+    "fecha_creacion": "2026-03-05T16:10:00Z"
+  },
+  {
+    "id": 8,
+    "nombre": "Laptop de ventas LAP-017",
+    "descripcion": "Laptop retirada por batería defectuosa; pendiente de diagnóstico.",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-03-12T13:00:00Z"
+  },
+  {
+    "id": 9,
+    "nombre": "Router perimetral RTR-001",
+    "descripcion": "   ",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-03-20T07:50:00Z"
+  },
+  {
+    "id": 10,
+    "nombre": "Monitor de diseño MON-022",
+    "descripcion": "Monitor 4K calibrado.",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-04-01T12:00:00Z"
+  },
+  {
+    "id": 11,
+    "nombre": "Disco externo DSK-005",
+    "descripcion": "Disco USB de 2 TB para respaldos semanales.",
+    "estado": "activo",
+    "fecha_creacion": "2026-04-08T15:30:00Z"
+  },
+  {
+    "id": 12,
+    "nombre": "Punto de acceso inalámbrico WAP-004",
+    "descripcion": "Punto de acceso Wi-Fi 6 instalado en la sala de reuniones del segundo piso.",
+    "estado": "activo",
+    "fecha_creacion": "2026-04-15T10:05:00Z"
+  },
+  {
+    "id": 13,
+    "nombre": "Impresora multifunción IMP-009",
+    "descripcion": null,
+    "estado": "activo",
+    "fecha_creacion": "2026-04-22T09:40:00Z"
+  },
+  {
+    "id": 14,
+    "nombre": "Servidor de respaldo SRV-004",
+    "descripcion": "Servidor torre dado de baja tras la migración de respaldos al nuevo almacenamiento; se conserva para consulta de registros históricos.",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-05-03T17:25:00Z"
+  },
+  {
+    "id": 15,
+    "nombre": "Computadora de escritorio PC-008",
+    "descripcion": "Equipo de recepción reemplazado por un modelo compacto.",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-05-10T08:00:00Z"
+  }
+]
